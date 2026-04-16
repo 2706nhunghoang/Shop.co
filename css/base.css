@@ -1,0 +1,68 @@
+
+/* Font Integral CF (Dành cho Tiêu đề) */
+@font-face {
+    font-family: "Integral CF";
+    src: url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.eot");
+    src: url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/e5cf4323214de97c3428d64ece016410.svg#Integral CF")format("svg");
+}
+
+/* Font Satoshi (Dành cho Văn bản thường) */
+@font-face {
+    font-family: "Satoshi";
+    src: url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.eot");
+    src: url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/2bf16335573007d828f4197c2b884c04.svg#Satoshi")format("svg");
+}
+
+/* css/base.css */
+/* --- 1. Cấu hình sử dụng --- */
+:root {
+/* Fonts */
+    --font-heading: "Integral CF", sans-serif;
+    --font-body: "Satoshi", sans-serif;
+
+    /* Colors */
+    --primary-black: #000000;
+    --bg-gray: #F2F0F1;
+    --text-gray: #606060;
+    --white: #FFFFFF;
+
+    /* Layout */
+    --container-width: 1240px;
+    --transition: all 0.3s ease;
+}
+
+/* --- 2. Áp dụng mặc định --- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 0; 
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--primary-black);
+}
+
+h1, h2, h3, .logo {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
